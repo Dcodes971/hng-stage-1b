@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<main class="page-wrapper">
+
+        <article class="profile-card" data-testid="test-profile-card">
+
+            <!-- Avatar -->
+            <figure class="avatar-wrapper">
+                <img
+                    src="avatar.jpg.jpg"
+                    alt="Daniel Fadipe avatar"
+                    class="avatar-img"
+                    data-testid="test-user-avatar"
+                >
+            </figure>
+
+            <!-- Name + Bio -->
+            <header class="profile-header">
+                <h2 class="profile-name" data-testid="test-user-name">Daniel Fadipe</h2>
+                <p class="profile-bio" data-testid="test-user-bio">
+                    Frontend developer & graphic designer based in Ijebu Ode, Nigeria.
+                    I build clean, accessible web experiences and love turning ideas into
+                    beautiful digital products.
+                </p>
+            </header>
+
+            <!-- Current Time in Milliseconds -->
+            <div class="time-wrapper">
+                <span class="time-label">Current Time (ms)</span>
+                <span
+                    class="user-time"
+                    data-testid="test-user-time"
+                    aria-live="polite"
+                    aria-label="Current time in milliseconds"
+                ></span>
+            </div>
+
+            <!-- Social Links -->
+            <nav aria-label="Social media links">
+                <ul class="social-links" data-testid="test-user-social-links" role="list">
+                    <li>
+                        <a
+                            href="https://Instagram.com/dcodes_media"
+                            data-testid="test-user-social-instagram"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Twitter profile"
+                        >
+                             Instagram
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://linkedin.com/in/dcodes971"
+                            data-testid="test-user-social-linkedin"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn profile"
+                        >
+                             LinkedIn
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://github.com/fadipe-songofjoy-daniel"
+                            data-testid="test-user-social-github"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="GitHub profile"
+                        >
+                             GitHub
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <!-- Hobbies -->
+            <section class="list-section" aria-labelledby="hobbies-heading">
+                <h3 id="hobbies-heading" class="list-heading">Hobbies</h3>
+                <ul class="info-list" data-testid="test-user-hobbies" role="list">
+                    <li>⚽ Football</li>
+                    <li>🎮 Gaming</li>
+                    <li>🎨 Designing</li>
+                </ul>
+            </section>
+
+            <!-- Dislikes -->
+            <section class="list-section" aria-labelledby="dislikes-heading">
+                <h3 id="dislikes-heading" class="list-heading">Dislikes</h3>
+                <ul class="info-list" data-testid="test-user-dislikes" role="list">
+                    <li>🔊 Noise</li>
+                    <li>🐌 Slow Internet</li>
+                    <li>⏳ Procrastination</li>
+                </ul>
+            </section>
+
+        </article>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

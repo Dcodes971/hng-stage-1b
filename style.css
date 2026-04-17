@@ -1,0 +1,208 @@
+
+
+/* ===== RESET & BASE ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #0d1117;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+/* ===== PAGE WRAPPER ===== */
+.page-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* ===== CARD ===== */
+.profile-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 32px 28px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ===== AVATAR ===== */
+.avatar-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.avatar-img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #e5e7eb;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== NAME + BIO ===== */
+.profile-header {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.profile-name {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0d1117;
+}
+
+.profile-bio {
+  font-size: 0.88rem;
+  color: #4b5563;
+  line-height: 1.6;
+}
+
+/* ===== TIME ===== */
+.time-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #f9fafb;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+.time-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.user-time {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #1a56db;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ===== SOCIAL LINKS ===== */
+.social-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1d4ed8;
+  background-color: #eff6ff;
+  padding: 6px 14px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.social-links a:hover {
+  background-color: #dbeafe;
+}
+
+.social-links a:focus-visible {
+  outline: 3px solid #1a56db;
+  outline-offset: 2px;
+}
+
+/* ===== HOBBIES & DISLIKES ===== */
+.list-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.list-heading {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.info-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.info-list li {
+  font-size: 0.82rem;
+  font-weight: 500;
+  background-color: #f3f4f6;
+  color: #374151;
+  padding: 5px 14px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (min-width: 768px) {
+  .profile-card {
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-width: 680px;
+    align-items: flex-start;
+  }
+
+  .avatar-wrapper {
+    width: 100%;
+  }
+
+  .profile-header {
+    width: 100%;
+  }
+
+  .time-wrapper {
+    width: 100%;
+  }
+
+  .social-links {
+    width: 100%;
+  }
+
+  .list-section {
+    flex: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-card {
+    padding: 24px 16px;
+  }
+
+  .profile-name {
+    font-size: 1.1rem;
+  }
+
+  .social-links {
+    gap: 8px;
+  }
+}
